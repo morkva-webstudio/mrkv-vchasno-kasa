@@ -1,4 +1,4 @@
-=== MORKVA Vchasno Kasa Integration ===
+=== morkva Vchasno Kasa Integration ===
 Contributors: bandido, dpmine
 Tags: WooCommerce, Vchasno Kasa, пРРО, Вчасно, Каса
 Requires at least: 5.2
