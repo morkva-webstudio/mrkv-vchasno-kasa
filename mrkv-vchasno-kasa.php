@@ -1,10 +1,9 @@
 <?php
 /**
- * Plugin Name: MORKVA Vchasno Kasa Integration
+ * Plugin Name: morkva Vchasno Kasa Integration
  * Plugin URI: https://kasa.vchasno.com.ua/
  * Description: Інтеграція WooCommerce з пРРО Вчасно.Каса
- * Version: 1.2.1
- * Tested up to: 7.1
+ * Version: 1.2.2
  * Requires at least: 5.2
  * Requires PHP: 7.1
  * Author: MORKVA
@@ -42,7 +41,7 @@ function mrkv_vchasno_kasa_admin_notice()
     $settings_url = esc_url( admin_url( 'admin.php?page=vchasno_kasa_settings' ) );
     $message = sprintf(
        /* translators: %s is the URL to the settings page */
-       __( '<strong>MORKVA Vchasno Kasa Integration</strong> Увага! Перевірте <strong><a href="%s">в налаштуваннях</a></strong> чи для всіх способів оплати вказані label.', 'mrkv-vchasno-kasa' ),
+       __( '<strong>morkva Vchasno Kasa Integration</strong> Увага! Перевірте <strong><a href="%s">в налаштуваннях</a></strong> чи для всіх способів оплати вказані label.', 'mrkv-vchasno-kasa' ),
        $settings_url
     );
 

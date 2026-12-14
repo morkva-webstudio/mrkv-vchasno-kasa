@@ -1,13 +1,13 @@
-=== MORKVA Vchasno Kasa Integration ===
+=== morkva Vchasno Kasa Integration ===
 Contributors: bandido, dpmine
 Tags: WooCommerce, Vchasno Kasa, пРРО, Вчасно, Каса
 Requires at least: 5.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.1
-Stable tag: 1.2.1
+Stable tag: 1.2.2
 License: GPLv2
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
-WooCommerce tested up to: 9.4.0
+WooCommerce tested up to: 11.3
 
 Плагін інтеграції WooCommerce з Kasa.vchasno.com.ua, сервісом програмної реєстрації розрахункових операцій (пРРО).
 
@@ -61,6 +61,9 @@ WooCommerce tested up to: 9.4.0
 7. Так виглядає створений чек
 
 == Що нового? ==
+
+= 1.2.2 =
+* [dev] перевірили сумісність з WordPress 7.2
 
 = 1.2.1 =
 * [new] додали збереження чеку продажу
