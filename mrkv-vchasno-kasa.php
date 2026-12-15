@@ -5,7 +5,7 @@
  * Description: Інтеграція WooCommerce з пРРО Вчасно.Каса
  * Version: 1.2.2
  * Requires at least: 5.2
- * Requires PHP: 7.1
+ * Requires PHP: 7.4
  * Author: MORKVA
  * Author URI: https://morkva.co.ua
  * Text Domain: mrkv-vchasno-kasa
