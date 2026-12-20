@@ -3,14 +3,14 @@
  * Plugin Name: morkva Vchasno Kasa Integration
  * Plugin URI: https://kasa.vchasno.com.ua/
  * Description: Інтеграція WooCommerce з пРРО Вчасно.Каса
- * Version: 1.2.2
+ * Version: 1.2.3
  * Requires at least: 5.2
  * Requires PHP: 7.4
  * Author: MORKVA
  * Author URI: https://morkva.co.ua
  * Text Domain: mrkv-vchasno-kasa
  * WC requires at least: 5.4.0
- * WC tested up to: 11.3
+ * WC tested up to: 11.4
  * Domain Path: /i18n/
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
