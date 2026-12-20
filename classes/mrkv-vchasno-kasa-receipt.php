@@ -791,9 +791,16 @@ if (!class_exists('MRKV_VCHASNO_KASA_RECEIPT')){
 	        $order_total = $this->order->get_total();
 	        $discount_order_total = 0.00;
 
+	        # A hold finalized for less (LiqPay, Plata by Mono): the receipt is for the charged amount, the rest is a discount
+	        $hold_final_amount = (float) $this->order->get_meta('mrkv_hold_final_amount');
+	        if($hold_final_amount > 0 && $hold_final_amount < (float) $order_total)
+	        {
+	        	$order_total = $hold_final_amount;
+	        }
+
 	        if($has_shipping_total_exclude && $this->order->get_shipping_total())
 	        {
-	        	$order_total = $this->order->get_total() - $this->order->get_shipping_total();
+	        	$order_total = $order_total - $this->order->get_shipping_total();
 	        }
 
 	        $payment_total = $order_total;
